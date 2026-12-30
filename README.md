@@ -166,7 +166,34 @@ Make sure MongoDB and the backend server are running.
 
 ## 📸 Project Screenshots
 
-Screenshots of the application modules will be added here.
+### 1. Login Page
+![Login Page](screenshots/login.png)
+
+### 2. Dashboard
+![Dashboard](screenshots/dashboard1.png)
+
+![Dashboard Features](screenshots/dashboard2.png)
+
+### 3. DSA Progress Tracker
+![DSA Tracker](screenshots/dsatracker.png)
+
+### 4. AI Resume Analyzer
+![Resume Analyzer](screenshots/resumeanalyzer.png)
+
+### 5. AI Mock Interview
+![AI Mock Interview](screenshots/aimockinterview.png)
+
+### 6. Learning Roadmap
+![Learning Roadmap](screenshots/Roadmap.png)
+
+### 7. Company Preparation
+![Company Preparation](screenshots/companypreparation.png)
+
+### 8. Core Subjects Preparation
+![Core Subjects](screenshots/coresubjects.png)
+
+### 9. My Activity and Progress Analytics
+![My Activity](screenshots/activity.png)
 
 ## 🌟 Future Enhancements
 
